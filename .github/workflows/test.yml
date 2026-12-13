@@ -7,7 +7,7 @@ jobs:
   verification:
     runs-on: ubuntu-latest
 
-    steps:
+steps:
       - name: Recuperer le projet
         uses: actions/checkout@v4
 
