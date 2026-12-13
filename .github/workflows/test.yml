@@ -7,7 +7,7 @@ jobs:
   verification:
     runs-on: ubuntu-latest
 
-steps:
+    steps:
       - name: Recuperer le projet
         uses: actions/checkout@v4
 
@@ -15,4 +15,4 @@ steps:
         run: test -f index.html
 
       - name: Afficher un message
-        run: echo "Le projet fonctionne !"
+        run: echo "Le projet est bien !"
