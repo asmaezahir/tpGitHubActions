@@ -10,6 +10,9 @@ jobs:
     steps:
       - name: Recuperer le projet
         uses: actions/checkout@v4
+      
+      - name: Installer node.js
+        uses: actions/setup-node.js@v4
 
       - name: Verifier le fichier HTML
         run: test -f index.html
